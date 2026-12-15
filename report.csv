@@ -1,0 +1,9 @@
+тип,источник,детали
+DNS-туннель,192.168.1.66,27 запросов
+Алерта,203.0.113.45,ET SCAN Nmap OS Detection
+Алерта,198.51.100.77,ET EXPLOIT Apache Log4j RCE (CVE-2021-44228)
+Алерта,203.0.113.45,ET SCAN Possible SSH Brute Force
+Уязвимость,CVE-2021-44228,CVSS 10.0 - Apache Log4j2 RCE (Log4Shell)
+Уязвимость,CVE-2022-22965,CVSS 9.8 - Spring Framework RCE (Spring4Shell)
+Уязвимость,CVE-2021-34527,CVSS 8.8 - Windows Print Spooler RCE (PrintNightmare)
+Уязвимость,CVE-2017-0144,CVSS 8.1 - Windows SMB EternalBlue RCE

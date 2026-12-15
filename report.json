@@ -1,0 +1,48 @@
+{
+  "dns_tunnels": [
+    {
+      "ip": "192.168.1.66",
+      "dns_queries": 27
+    }
+  ],
+  "alerts": [
+    {
+      "src_ip": "203.0.113.45",
+      "signature": "ET SCAN Nmap OS Detection",
+      "severity": 2
+    },
+    {
+      "src_ip": "198.51.100.77",
+      "signature": "ET EXPLOIT Apache Log4j RCE (CVE-2021-44228)",
+      "severity": 1
+    },
+    {
+      "src_ip": "203.0.113.45",
+      "signature": "ET SCAN Possible SSH Brute Force",
+      "severity": 3
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2021-44228",
+      "cvss": 10.0,
+      "title": "Apache Log4j2 RCE (Log4Shell)"
+    },
+    {
+      "id": "CVE-2022-22965",
+      "cvss": 9.8,
+      "title": "Spring Framework RCE (Spring4Shell)"
+    },
+    {
+      "id": "CVE-2021-34527",
+      "cvss": 8.8,
+      "title": "Windows Print Spooler RCE (PrintNightmare)"
+    },
+    {
+      "id": "CVE-2017-0144",
+      "cvss": 8.1,
+      "title": "Windows SMB EternalBlue RCE"
+    }
+  ],
+  "total_threats": 8
+}
